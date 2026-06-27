@@ -1,0 +1,33 @@
+<h1>Document Dashboard</h1>
+
+<p>Total Documents: {{ total_documents }}</p>
+
+<p>Processed: {{ processed_documents }}</p>
+
+<p>Pending: {{ pending_documents }}</p>
+
+<p>Duplicates: {{ duplicate_documents }}</p>
+
+<hr>
+
+{% for document in documents %}
+
+<p>
+
+{{ document.title }}
+
+|
+
+{{ document.status }}
+
+|
+
+{{ document.extension }}
+
+|
+
+{{ document.file_size }} bytes
+
+</p>
+
+{% endfor %}
